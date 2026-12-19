@@ -20,7 +20,7 @@ Source: Kaggle.com
 
 Dataset: Student Performance / Student Marks Dataset.
 
-# Key data fields:
+*Key data fields:*
 - Student ID
 - Gender
 - Previous Score
@@ -38,16 +38,19 @@ The dataset contains student-level academic and demographic information used to 
 6. Business Impact and Insights
 Although this is an education-focused project, its business intelligence approach can help educational institutions improve academic monitoring and decision-making.
 
-# Key Insights:
+*Key Insights:*
 - Student Demographics: Out of 500 students, 273 are female and 227 are male, providing insights into gender distribution.
 - Overall Performance: The aggregate final score is approximately 28K, offering a snapshot of overall academic performance.
 - Performance Comparison: Comparing previous and final scores helps identify students whose academic performance has improved or declined.
 - Individual Performance Tracking: Student-wise score analysis helps identify high-performing students and those who may require additional academic support.
 - Data-Driven Decisions: Interactive filters and visualizations make it easier to explore student performance and identify areas requiring attention.
 
-# Business Impact:
+*Business Impact:*
 - Supports data-driven academic planning.
 - Helps educators identify students who may need additional support.
 - Simplifies student performance monitoring.
 - Enables better understanding of academic performance patterns.
 - Reduces the effort required for manual analysis and reporting.
+
+*Screenshot*
+https://github.com/SimranGhadi/Students-Mark-Report/blob/main/Students%20Marks%20Report.png
